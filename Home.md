@@ -1,1 +1,1 @@
-Welcome to the thinknetica_test_guru wiki!
+![](https://user-images.githubusercontent.com/8470747/63655672-d8a01300-c793-11e9-93c2-701baf7c3733.png)
